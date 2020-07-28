@@ -3,7 +3,7 @@
 ## 1.0 (6/19/2020)
 - View businesses in Lincoln by category
 
-## 1.1
+## 1.1 (7/28/2020)
 - Update UI to match mocks
 
 ## 2.0
