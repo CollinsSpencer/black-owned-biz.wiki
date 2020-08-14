@@ -6,7 +6,7 @@
 ## 1.1 (7/28/2020)
 - Update UI to match mocks
 
-## 2.0
+## 2.0 (8/13/2020)
 - Allow users to submit new business listings
     - Update UI on the `/add` page
 - Only display listings that have property `display = true`
