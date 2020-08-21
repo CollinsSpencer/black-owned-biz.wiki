@@ -12,6 +12,9 @@
 - Only display listings that have property `display = true`
 - `display` property is manually updated
 
+## 2.0.1 (8/21/2020)
+- Fix bug with displaying last updated time
+
 ## 2.1
 - Allow users to add, edit, and delete business listings by using pending changes table
 - Allow moderators to approve/deny pending changes via GUI
